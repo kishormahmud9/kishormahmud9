@@ -1,48 +1,86 @@
-<h1 align="center">Hi 👋, I'm Kishor Mahmud</h1>
+<div align="center">
 
-<h3 align="center">
-Full Stack Developer • AI SaaS Engineer • Building Scalable Web Applications
-</h3>
+# 👋 Hi, I'm Kishor Mahmud
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js;Prisma+%7C+PostgreSQL+%7C+Docker;Building+Enterprise+AI+SaaS+Platforms;Always+Learning+New+Technologies" />
+### Full Stack Software Engineer
+
+<p>
+Passionate about creating modern web applications with clean architecture.
 </p>
 
+<p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Engineer;Building+Modern+Web+Applications;Node.js+%7C+Next.js+%7C+React;Clean+Architecture+%7C+Scalable+Systems;Always+Learning+Something+New" alt="Typing SVG" />
+</p>
+
+<p>
+<a href="https://github.com/kishormahmud9">
+<img src="https://img.shields.io/github/followers/kishormahmud9?label=Followers&style=for-the-badge" />
+</a>
+
+<a href="https://github.com/kishormahmud9?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-View-blue?style=for-the-badge" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=kishormahmud9&style=for-the-badge" />
+
+</p>
+
+</div>
+
 ---
 
-## 🚀 About Me
+# 💫 About Me
 
-I'm a passionate **Full Stack Developer** from **Bangladesh** with experience building modern web applications, enterprise SaaS platforms, and AI-powered solutions.
+I'm a Full Stack Software Engineer passionate about building reliable, scalable, and maintainable web applications.
 
-I enjoy designing scalable backend architectures, creating clean frontend experiences, and solving real-world business problems through software.
+I enjoy designing clean system architectures, creating intuitive user experiences, and transforming complex business requirements into production-ready software solutions.
 
-- 💼 Full Stack Developer
+My primary focus is developing modern applications with performance, scalability, and long-term maintainability in mind.
+
+- 💻 Full Stack Software Engineer
 - 🌍 Based in Bangladesh
-- 🚀 Building Enterprise AI SaaS Platforms
-- 🤖 Exploring AI Agents & Automation
-- 📚 Continuously learning new technologies
-- ⚡ Passionate about clean architecture & scalable systems
+- 🚀 Passionate about scalable web applications
+- 🏗️ Clean Architecture enthusiast
+- 🤖 Exploring AI-powered software solutions
+- 📖 Always learning modern technologies
+- ⚡ Open to exciting collaborations and challenging projects
 
 ---
 
-# 💻 Tech Stack
+# 🚀 What I'm Working On
+
+- 🌐 AI Omnichannel Platform
+- 🎙️ Voice AI Solutions
+- 🍽️ Restaurant POS Systems
+- 💼 Portfolio & Personal Projects
+- 🔍 Exploring AI Engineering and Intelligent Automation
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=javascript,typescript,html,css" />
+</p>
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,html,css,tailwind,vite" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
 </p>
 
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 ### Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" />
 </p>
 
 ### DevOps & Cloud
@@ -59,59 +97,45 @@ I enjoy designing scalable backend architectures, creating clean frontend experi
 
 ---
 
-# 🚀 Current Focus
+# 🚀 Featured Projects
 
-Currently building **Enterprise AI Commerce Platform** featuring:
+## 🤖 AI Omnichannel Platform
 
-- 🤖 AI Chatbot
-- 🎙️ AI Voice Assistant
-- 📚 Enterprise Knowledge Base
-- 💬 Internal Team Chat
-- 🛒 Multi-Tenant eCommerce
-- 📊 Analytics Dashboard
-- ⚙️ Workflow Automation
+An intelligent multi-channel communication platform designed to streamline customer interactions and automate business workflows.
+
+**Tech**
+
+`Next.js` `React` `Node.js` `Express` `Prisma` `PostgreSQL`
 
 ---
 
-# 📌 Featured Projects
+## 🎙️ Voice AI
 
-### 🛒 ReadyMart Smart AI Platform
+AI-powered voice interaction platform focused on real-time communication and automation.
 
-Enterprise AI-powered eCommerce Platform built with:
+**Tech**
 
-- Next.js
-- Node.js
-- Express
-- Prisma ORM
-- PostgreSQL
-- Redis
-- Docker
-- AI Chatbot
-- Voice AI
+`Node.js` `OpenAI` `REST APIs`
 
 ---
 
-### 🤖 AI Omnichannel Management System
+## 🍽️ Restaurant POS
 
-A scalable communication platform integrating multiple customer channels with AI-powered automation.
+A modern Point of Sale system designed for restaurants with inventory, billing, reporting, and order management.
 
----
+**Tech**
 
-### 🌐 Full Stack Web Applications
-
-Modern business applications using:
-
-- React
-- Next.js
-- Express
-- PostgreSQL
-- REST APIs
-- Authentication
-- Role Management
+`React` `Express` `PostgreSQL`
 
 ---
 
-# 📊 GitHub Stats
+## 🌐 Portfolio
+
+A modern developer portfolio showcasing projects, experience, and technical expertise.
+
+---
+
+# 📊 GitHub Statistics
 
 <p align="center">
 
@@ -133,7 +157,7 @@ Modern business applications using:
 
 ---
 
-# 📈 Contribution Graph
+# 📈 Activity Graph
 
 <p align="center">
 
@@ -143,50 +167,46 @@ Modern business applications using:
 
 ---
 
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=kishormahmud9&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</p>
-
----
-
-# 📚 Currently Learning
+# 🌱 Currently Learning
 
 - AI Engineering
 - AI Agents
-- LLM Applications
-- Vector Databases
-- RAG Systems
-- Enterprise Architecture
-- Kubernetes
+- Large Language Models (LLMs)
+- RAG Applications
+- System Design
+- Scalable Backend Architecture
+- Cloud & DevOps
 
 ---
 
-# 🌎 Connect With Me
+# 🤝 Let's Connect
 
 <p>
 
 <a href="https://github.com/kishormahmud9">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:your@email.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://yourportfolio.com">
+<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge"/>
 </a>
 
 </p>
 
 ---
 
-<p align="center">
+<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=kishormahmud9&label=Profile%20Views&color=0e75b6&style=flat"/>
+### ⭐ Thanks for visiting my profile!
 
-</p>
+*"Code with purpose. Build with passion. Learn without limits."*
 
----
-
-<h3 align="center">
-
-⭐ Thanks for visiting my profile ⭐
-
-</h3>
+</div>
