@@ -151,7 +151,7 @@ A modern developer portfolio showcasing projects, experience, and technical expe
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kishormahmud9&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com/?user=kishormahmud9"/>
 
 </p>
 
